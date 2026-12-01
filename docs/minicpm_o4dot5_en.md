@@ -1145,12 +1145,12 @@ Inference using Hugging Face Transformers on NVIDIA GPUs. Please ensure `transfo
 
 - Without TTS or streaming inference:
 ```bash
-pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils>=1.0.5"
+pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils>=1.0.6"
 ```
 
 - With TTS or streaming inference:
 ```bash
-pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils[all]>=1.0.5"
+pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils[all]>=1.0.6"
 ```
 
 <details>
@@ -1963,7 +1963,7 @@ msgs = [
         "content": [
             {"type": "image_url", "image_url": {"url": "/path/to/image.jpg"}},
             {"type": "audio_url", "audio_url": {"url": "/path/to/audio.wav"}},
-            {"type": "video_url", "video_url": {"url": "/path/to/video.mp4", "use_audio": True}},
+            {"type": "video_url", "video_url": {"url": "/path/to/video.mp4", "use_audio": False}},
             {"type": "text", "text": "Describe this."}
         ]
     }
@@ -1978,6 +1978,8 @@ msgs = [
 | `image_url` | `{"type": "image_url", "image_url": {"url": "..."}}` | `PIL.Image` |
 | `audio_url` | `{"type": "audio_url", "audio_url": {"url": "..."}}` | `np.ndarray` (16kHz mono) |
 | `video_url` | `{"type": "video_url", "video_url": {"url": "...", "stack_frames": 1, "use_audio": True}}` | `List[Image, ndarray, ...]` |
+
+For video frames only, set `use_audio` to `False` inside `video_url`. This works with silent videos and skips the audio track when one is present. Use `minicpmo-utils>=1.0.6`. If you have a local model copy, update its [`utils.py`](https://huggingface.co/openbmb/MiniCPM-o-4_5/blob/main/utils.py) so it passes this option to the video reader.
 
 - **URL sources**: local file paths or `http://`/`https://` URLs
 - **Mixed formats**: native objects and structured dicts can be combined in the same content list
