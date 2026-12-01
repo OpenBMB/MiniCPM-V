@@ -104,9 +104,10 @@ pip install "transformers[torch]>=5.18.0" torchvision torchcodec
 >    ```bash
 >    pip install "transformers[torch]>=5.18.0" torchvision av
 >    ```
-> 2. **安装 torch 时指定 CUDA 版本**以匹配当前环境（如 CUDA 12.8）：
+> 2. **指定 CUDA 版本**以匹配当前环境（如 CUDA 12.8）。先从 PyTorch 轮子索引安装 CUDA 版本的 PyTorch 相关包，再从 PyPI 单独安装 Transformers：
 >    ```bash
->    pip install "transformers>=5.18.0" torchvision torchcodec --index-url https://download.pytorch.org/whl/cu128
+>    pip install torch torchvision torchcodec --index-url https://download.pytorch.org/whl/cu128
+>    pip install "transformers[torch]>=5.18.0"
 >    ```
 
 

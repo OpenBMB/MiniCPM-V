@@ -104,9 +104,10 @@ pip install "transformers[torch]>=5.18.0" torchvision torchcodec
 >    ```bash
 >    pip install "transformers[torch]>=5.18.0" torchvision av
 >    ```
-> 2. **Pin the CUDA version** when installing torch to match your environment (e.g. CUDA 12.8):
+> 2. **Pin the CUDA version** to match your environment (e.g. CUDA 12.8). Install the CUDA wheels from PyTorch's index, then install Transformers separately from PyPI:
 >    ```bash
->    pip install "transformers>=5.18.0" torchvision torchcodec --index-url https://download.pytorch.org/whl/cu128
+>    pip install torch torchvision torchcodec --index-url https://download.pytorch.org/whl/cu128
+>    pip install "transformers[torch]>=5.18.0"
 >    ```
 
 ##### Load the Model <!-- omit in toc -->
