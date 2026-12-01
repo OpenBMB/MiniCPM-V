@@ -1178,6 +1178,8 @@ pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio
 </details>
 
 
+Download the sample files needed by your example from the [Hugging Face model repository’s `assets` directory](https://huggingface.co/openbmb/MiniCPM-o-4_5/tree/main/assets) and save them under `assets/` in your working directory. You can also replace the example paths with paths to your own files.
+
 ##### Model Initialization
 
 <details>
