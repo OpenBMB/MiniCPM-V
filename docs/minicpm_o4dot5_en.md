@@ -2040,8 +2040,8 @@ MiniCPM-o 4.5 supports [inference frameworks](./deployment_en.md#supported-infer
 <summary>Click to view limitations.</summary>
 
 As an experimental trial, we find MiniCPM-o 4.5 has notable limitations worth further investigation and improvement.
-- **Foundation Capability.** The full-duplex omni-modality live streaminig capability still needs improvement in its foundation capability.
-- **Unstable Speech Output in Omni Mode.** Speech synthesis can mispronounce characters in full-duplex omni-modal live streaminig mode.
+- **Foundation Capability.** The full-duplex omni-modality live streaming capability still needs improvement in its foundation capability.
+- **Unstable Speech Output in Omni Mode.** Speech synthesis can mispronounce characters in full-duplex omni-modal live streaming mode.
 - **Mixed Language.** The model can sometimes respond with mixed English and Chinese in speech and omni mode.
 - **High-latency on Web Demo.** Users may experience unusual high-latency or even miss part of model output fragments when using our web demo hosted on overseas servers. We recommend deploying the demo locally or with good network connections.
 

@@ -98,7 +98,7 @@ SWIFT supports training on the local dataset,the training steps are as follows:
 ```
 2. LoRA Tuning:
 
-The LoRA target model are k and v weight in LLM you should pay attention to the eval_steps,maybe you should set the eval_steps to a large value, like 200000,beacuase in the eval time , SWIFT will return a memory bug so you should set the eval_steps to a very large value.
+The LoRA target model are k and v weight in LLM you should pay attention to the eval_steps,maybe you should set the eval_steps to a large value, like 200000,because in the eval time , SWIFT will return a memory bug so you should set the eval_steps to a very large value.
 ```shell
 # Experimental environment: A100
 # 32GB GPU memory
