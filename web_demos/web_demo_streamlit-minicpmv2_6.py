@@ -159,7 +159,7 @@ def encode_video(video_path):
     vr = VideoReader(video_path, ctx=cpu(0))
 
     # Calculate the sampling interval to sample video frames at 1 FPS
-    sample_fps = round(vr.get_avg_fps() / 1)  # Use integer FPS
+    sample_fps = max(1, round(vr.get_avg_fps()))  # Use integer FPS
     frame_idx = list(range(0, len(vr), sample_fps))
 
     # If the number of sampled frames exceeds the maximum limit, uniformly sample them
