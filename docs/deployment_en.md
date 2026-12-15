@@ -196,14 +196,15 @@ FlagRelease is a platform developed by the FlagOS team for automatic migration, 
 
 </details>
 
-### Training: LLaMA-Factory, SWIFT
+### Training: LLaMA-Factory, SWIFT, VeRL-Omni
 
-We support fine-tuning with LLaMA-Factory, SWIFT. Refer to our [Cookbook](https://github.com/OpenSQZ/MiniCPM-V-Cookbook) for more details.
+We support fine-tuning with LLaMA-Factory, SWIFT, and RL post-training with [VeRL-Omni](https://github.com/verl-project/verl-omni). Refer to our [Cookbook](https://github.com/OpenSQZ/MiniCPM-V-Cookbook) for more details.
 
 | Framework | MiniCPM-V 4.7 | Previous MiniCPM-V/o Models |
 |:---|:---:|:---:|
 | LLaMA-Factory | [Guide](https://github.com/OpenSQZ/MiniCPM-V-CookBook/tree/main/finetune/llamafactory) | [Guide](https://github.com/OpenSQZ/MiniCPM-V-CookBook/tree/main/finetune/llamafactory) |
 | SWIFT | [Guide](https://github.com/OpenSQZ/MiniCPM-V-CookBook/blob/main/finetune/swift/swift_minicpmv47_35b.md) | [Guide](https://github.com/OpenSQZ/MiniCPM-V-CookBook/tree/main/finetune/swift) |
+| [VeRL-Omni](https://github.com/verl-project/verl-omni) | - | MiniCPM-o 4.5 RL: [GSPO](https://github.com/verl-project/verl-omni/tree/main/examples/gspo_trainer/minicpm) · [DPO](https://github.com/verl-project/verl-omni/tree/main/examples/dpo_trainer/minicpm) · [OPD](https://github.com/verl-project/verl-omni/tree/main/examples/opd_trainer/minicpm_o) |
 
 
 ### API
