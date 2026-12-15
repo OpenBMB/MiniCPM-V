@@ -2030,7 +2030,7 @@ Requirements:
 
 #### Use MiniCPM-o 4.5 in Other Inference and Training Frameworks
 
-MiniCPM-o 4.5 supports [inference frameworks](./deployment_en.md#supported-inference-and-training-frameworks-and-api) including vLLM, SGLang, llama.cpp, Ollama, and [training frameworks](./deployment_en.md#supported-inference-and-training-frameworks-and-api) including LLaMA-Factory, SWIFT.
+MiniCPM-o 4.5 supports [inference frameworks](./deployment_en.md#supported-inference-and-training-frameworks-and-api) including vLLM, SGLang, llama.cpp, Ollama, and [training frameworks](./deployment_en.md#supported-inference-and-training-frameworks-and-api) including LLaMA-Factory, SWIFT, and [VeRL-Omni](https://github.com/verl-project/verl-omni) (GSPO / DPO / OPD RL post-training).
 
 
 
