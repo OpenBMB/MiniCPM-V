@@ -51,7 +51,10 @@ def parse_args():
     parser.add_argument("--model_name", type=str, default="")
     parser.add_argument("--model_path", type=str, default="")
 
-    parser.add_argument("--generate_method", type=str, default="", help="generate with interleave or not.")
+    parser.add_argument(
+        "--generate_method", choices=("interleave", "old"), default="interleave",
+        help="Generation method for VQA inference (default: %(default)s).",
+    )
 
     parser.add_argument("--device", type=str, default="cuda:0")
     parser.add_argument('--batchsize', type=int, default=1, help='Batch size for processing.')
