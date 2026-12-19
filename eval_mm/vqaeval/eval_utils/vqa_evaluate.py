@@ -388,29 +388,30 @@ def evaluate_VQA(
     for item in dataset:
         image_list.append(item["image_path"])
     
+    if generate_method == "old":
+        generate = model.generate
+    elif generate_method == "interleave":
+        generate = model.generate_with_interleaved
+    else:
+        raise ValueError(f"Wrong generate paradigm {generate_method}!")
+
     predictions = []
     
     for batch in tqdm(dataloader, desc="Running inference"):
         image_paths, questions, gt_answers, ocr_tokens_list, question_ids, question_type = batch
 
         with torch.no_grad():
-            if generate_method == "old":
-                outputs = model.generate(images=image_paths, questions=questions, datasetname=dataset_name)
-            elif generate_method == "interleave":
-                outputs = model.generate_with_interleaved(images=image_paths, questions=questions, datasetname=dataset_name)
-            else:
-                raise Exception(f"Wrong generate paradigm {generate_method}!")
-            
-            for i in range(len(outputs)):
+            for index, (image_path, question) in enumerate(zip(image_paths, questions)):
+                answer, = generate(images=[image_path], questions=[question], datasetname=dataset_name)
                 answer_dict = {
-                    'question_id': question_ids[i],
-                    'question': questions[i],
-                    'answer': outputs[i],
-                    'gt_answers': gt_answers[i],
-                    'image_path': image_paths[i],
+                    'question_id': question_ids[index],
+                    'question': question,
+                    'answer': answer,
+                    'gt_answers': gt_answers[index],
+                    'image_path': image_path,
                     'model_name': model_name,
-                    'question_type': question_type[i]
-                }              
+                    'question_type': question_type[index]
+                }
                 predictions.append(answer_dict)
                     
     if torch.distributed.is_initialized():
