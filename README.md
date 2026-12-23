@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <sub>🌐 <strong>Global:</strong> <a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/realtime-o5">API Guide</a></sub>
+  <sub>🌐 <strong>Global:</strong> <a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/o5_5">API Guide</a></sub>
   &emsp;&emsp;
-  <sub>🇨🇳 <strong>Mainland China:</strong> <a href="https://platform.modelbest.cn/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API Guide</a></sub>
+  <sub>🇨🇳 <strong>Mainland China:</strong> <a href="https://platform.modelbest.cn/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/o5_5">API Guide</a></sub>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </div>
 
 ## News
-- **2026-12-23** 🔥🔥🔥 We release **MiniCPM-o 5.5 API**, the world's first native full-duplex omnimodal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the **[Official Platform](https://platform.modelbest.ai/playground/duplex)** or follow the **[API Guide](https://platform.modelbest.ai/console/docs/api/realtime-o5)** to integrate it into your application.
+- **2026-12-23** 🔥🔥🔥 We release **MiniCPM-o 5.5 API**, the world's first native full-duplex omnimodal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the **[Official Platform](https://platform.modelbest.ai/playground/duplex)** or follow the **[API Guide](https://platform.modelbest.ai/console/docs/api/o5_5)** to integrate it into your application.
 - 2026-10-28 We open-source the [MiniCPM-OCR suite](https://github.com/OpenBMB/MiniCPM-OCR), pairing two models for **fast, accurate parsing and result verification**: **MiniCPM-OCR 1.0** (based on **MiniCPM-V 4.6**, SOTA on Real5-OmniDocBench and OCRBench v2) and **MiniCPM-OCR Jev** for result correctness checks.
 - 2026-10-15 · We release **DSpark speculative decoding heads** in **BF16 and GGUF** for both MiniCPM-V 4.7 variants: **1B** ([**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark), [**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)) and **35B-A3B** ([**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark), [**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)).
 - 2026-10-12 · MiniCPM-V 4.7 released — the first open-source MoE model to run smoothly on-device without compromising performance, setting a new multimodal performance–efficiency Pareto frontier. [See what's new](./docs/minicpm_v4dot7_en.md).
