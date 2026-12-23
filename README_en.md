@@ -38,7 +38,7 @@ MiniCPM-o 5.5 is the world's first **native full-duplex omnimodal agent model**.
 ### Open-Source Release
 
 <p align="center">
-  <a href="./docs/minicpm_o5dot5_en.md#model-weights"><img src="./assets/minicpmo5dot5/coming-soon.svg" alt="MiniCPM-o 5.5 model weights, code, and deployment guides are coming soon." width="100%"></a>
+  <img src="./assets/minicpmo5dot5/coming-soon.svg" alt="MiniCPM-o 5.5 model weights, code, and deployment guides are coming soon." width="100%">
 </p>
 
 ### Evaluation
