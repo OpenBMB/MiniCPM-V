@@ -11,17 +11,17 @@
 </p>
 
 <p>
-  <sub><a href="https://platform.modelbest.cn/playground/duplex">官方体验平台</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API 指南</a> &nbsp;|&nbsp; 中文 · <a href="./README_en.md">English</a></sub>
+  <sub><a href="https://platform.modelbest.cn/playground/duplex">官方体验平台</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/o5_5">API 指南</a> &nbsp;|&nbsp; 中文 · <a href="./README_en.md">English</a></sub>
 </p>
 
 </div>
 
 ## 最新动态
 
-- **2026-12-23** 🔥🔥🔥 我们正式发布 **MiniCPM-o 5.5 API**。MiniCPM-o 5.5 是全球首个原生全双工全模态智能体模型，能够边听边看边说，边思考边行动。欢迎前往[**官方体验平台**](https://platform.modelbest.cn/playground/duplex)试用，或参考 [**API 指南**](https://platform.modelbest.cn/console/docs/api/realtime-o5) 将模型接入你的应用。
+- **2026-12-23** 🔥🔥🔥 我们正式发布 **MiniCPM-o 5.5 API**。MiniCPM-o 5.5 是全球首个原生全双工全模态智能体模型，能够边听边看边说，边思考边行动。欢迎前往[**官方体验平台**](https://platform.modelbest.cn/playground/duplex)试用，或参考 [**API 指南**](https://platform.modelbest.cn/console/docs/api/o5_5) 将模型接入你的应用。
 - 2026-10-28 · 我们开源了 [MiniCPM-OCR 套件](https://github.com/OpenBMB/MiniCPM-OCR)，包含两个模型，兼顾**快速准确解析与质量把关**：**MiniCPM-OCR 1.0**（基于 **MiniCPM-V 4.6**，Real5-OmniDocBench 与 OCRBench v2 SOTA）和用于结果正确性检查的 **MiniCPM-OCR Jev**。
-- **2026-10-15** · 我们发布了 MiniCPM-V 4.7 的 **DSpark 投机采样头**，两个尺寸均提供 **BF16 和 GGUF 版本**：**1B**（[**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark)、[**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)）和 **35B-A3B**（[**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark)、[**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)）。
-- **2026-10-12 · MiniCPM-V 4.7 发布** — 首个端侧无损流畅运行的开源 MoE 模型，刷新多模态性能—效率帕累托前沿。[查看这一代的新变化](./docs/minicpm_v4dot7_zh.md)。
+- 2026-10-15 · 我们发布了 MiniCPM-V 4.7 的 **DSpark 投机采样头**，两个尺寸均提供 **BF16 和 GGUF 版本**：**1B**（[**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark)、[**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)）和 **35B-A3B**（[**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark)、[**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)）。
+- 2026-10-12 · **MiniCPM-V 4.7 发布** — 首个端侧无损流畅运行的开源 MoE 模型，刷新多模态性能—效率帕累托前沿。[查看这一代的新变化](./docs/minicpm_v4dot7_zh.md)。
 
 ## MiniCPM-o 5.5
 
