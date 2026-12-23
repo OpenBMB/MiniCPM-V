@@ -10,8 +10,14 @@
   <strong><a href="./docs/minicpm_v4dot7_en.md">MiniCPM-V 4.7</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B" title="MiniCPM-V 4.7 35B-A3B on Hugging Face">🤗</a>&nbsp;35B-A3B&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" title="MiniCPM-V 4.7 1B on Hugging Face">🤗</a>&nbsp;1B&nbsp;<a href="https://huggingface.co/spaces/openbmb/MiniCPM-V-4.7-Demo" title="MiniCPM-V 4.7 Demo">🤖</a>
 </p>
 
-<p>
-  <sub><a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/realtime-o5">API Guide</a> &nbsp;|&nbsp; <a href="./README_zh.md">中文</a> · English</sub>
+<p align="center">
+  <sub>🌐 <strong>Global:</strong> <a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/realtime-o5">API Guide</a></sub>
+  &emsp;&emsp;
+  <sub>🇨🇳 <strong>Mainland China:</strong> <a href="https://platform.modelbest.cn/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API Guide</a></sub>
+</p>
+
+<p align="center">
+  <sub><a href="./README_zh.md">中文</a> &nbsp;|&nbsp; English</sub>
 </p>
 
 </div>
