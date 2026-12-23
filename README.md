@@ -11,7 +11,11 @@
 </p>
 
 <p>
-  <sub><a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/realtime-o5">API Guide</a> &nbsp;|&nbsp; <a href="./README_zh.md">中文</a> · English</sub>
+  <sub>🌐 <strong>Global:</strong> <a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/realtime-o5">API Guide</a></sub>
+  &nbsp;|&nbsp;
+  <sub>🇨🇳 <strong>Mainland China:</strong> <a href="https://platform.modelbest.cn/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API Guide</a></sub>
+  <br>
+  <sub><a href="./README_zh.md">中文</a> · English</sub>
 </p>
 
 </div>
