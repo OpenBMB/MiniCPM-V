@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <sub><a href="https://platform.modelbest.cn/playground/duplex">官方体验平台</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API 指南</a> &nbsp;|&nbsp; 中文 · <a href="./README.md">English</a></sub>
+  <sub><a href="https://platform.modelbest.cn/playground/duplex">官方体验平台</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API 指南</a> &nbsp;|&nbsp; 中文 · <a href="./README_en.md">English</a></sub>
 </p>
 
 </div>
