@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title description">
+  <title id="title">MiniCPM-o 5.5 · Coming Soon</title>
+  <desc id="description">An hourglass marks the upcoming release of the model weights, code, and deployment guides.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="240" rx="22"/></clipPath>
+    <linearGradient id="night" x2=".4" y2="1">
+      <stop stop-color="#070b3c"/>
+      <stop offset="1" stop-color="#21289d"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#93ddff"/>
+      <stop offset=".28" stop-color="#7787ff"/>
+      <stop offset=".63" stop-color="#414fef" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#313ed6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="642" x2="1220">
+      <stop stop-color="#9285ff" stop-opacity="0"/>
+      <stop offset=".27" stop-color="#bdcfff"/>
+      <stop offset=".59" stop-color="#9df2ff"/>
+      <stop offset=".83" stop-color="#ffddff"/>
+      <stop offset="1" stop-color="#bebdff" stop-opacity=".6"/>
+    </linearGradient>
+    <path id="strand" d="M428 265C684 280 731 16 928 116S1114 47 1260 49"/>
+    <g id="ribbon" fill="none" stroke="url(#wave)">
+      <use xlink:href="#strand" transform="rotate(-6 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(-5 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(-4 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(-3 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(-2 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(-1 824 94)"/>
+      <use xlink:href="#strand" stroke-width="1.8"/>
+      <use xlink:href="#strand" transform="rotate(1 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(2 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(3 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(4 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(5 824 94)"/>
+      <use xlink:href="#strand" transform="rotate(6 824 94)"/>
+    </g>
+    <path id="spark" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12Z"/>
+    <linearGradient id="glass">
+      <stop stop-color="#b8f6ff"/>
+      <stop offset=".12" stop-color="#6c96ff"/>
+      <stop offset=".33" stop-color="#3446c9" stop-opacity=".86"/>
+      <stop offset=".6" stop-color="#2637ae" stop-opacity=".78"/>
+      <stop offset=".87" stop-color="#8b80f9"/>
+      <stop offset="1" stop-color="#ffdcff"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="white"/>
+      <stop offset=".38" stop-color="#c5efff"/>
+      <stop offset="1" stop-color="#7a84f2"/>
+    </linearGradient>
+    <linearGradient id="sand" x2=".24" y2="1">
+      <stop stop-color="#fffac8"/>
+      <stop offset=".55" stop-color="#ffcf86"/>
+      <stop offset="1" stop-color="#ff9695"/>
+    </linearGradient>
+    <g id="cap">
+      <rect x="-67" y="-89" width="134" height="15" rx="7.5" fill="url(#rim)" stroke="#e1e7ff" stroke-width="1.5"/>
+      <path d="M-59-86H59" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="240" fill="url(#night)"/>
+    <ellipse cx="931" cy="117" rx="490" ry="284" fill="url(#halo)"/>
+    <use xlink:href="#ribbon" opacity=".73"/>
+    <use xlink:href="#ribbon" transform="translate(0 254) scale(1 -.86)" opacity=".35"/>
+    <g fill="white">
+      <use xlink:href="#spark" x="806" y="54"/>
+      <use xlink:href="#spark" transform="translate(1049 172) scale(1.28)"/>
+      <use xlink:href="#spark" transform="translate(1085 55) scale(.74)"/>
+      <use xlink:href="#spark" transform="translate(773 187) scale(.62)"/>
+      <circle cx="839" cy="38" r="2.4"/>
+      <circle cx="718" cy="87" r="1.8"/>
+      <circle cx="818" cy="166" r="2.6"/>
+      <circle cx="1043" cy="84" r="2"/>
+      <circle cx="1090" cy="191" r="2.3"/>
+      <circle cx="1143" cy="128" r="1.7"/>
+    </g>
+
+    <g transform="translate(932 120)">
+      <path d="M-55-75C-55-19-9-17-9 0S-55 19-55 75H55C55 19 9 17 9 0S55-19 55-75Z" fill="url(#glass)" stroke="#e4f5ff" stroke-width="3"/>
+      <path d="M-43-52C-35-28-3-16 0-4C3-16 35-28 43-52Q0-45-43-52Z" fill="url(#sand)"/>
+      <ellipse cy="-52" rx="43" ry="4.5" fill="#fff5c2"/>
+      <path d="M-46 73Q-45 65-32 61C-17 56-9 45 0 45S17 56 32 61Q45 65 46 73Z" fill="url(#sand)"/>
+      <g fill="#fff7cd">
+        <circle cy="-1" r="2.4"/><circle cx="1" cy="7" r="1.6"/>
+        <circle cx="-1" cy="15" r="2.1"/><circle cy="24" r="1.7"/>
+        <circle cx="2" cy="31" r="1.4"/><circle cx="-2" cy="38" r="1.9"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-linecap="round">
+        <path d="M-46-65Q-44-43-25-29M-46 63Q-43 42-25 29" stroke-width="5" opacity=".76"/>
+        <path d="M44-44Q38-31 23-22M44 44Q38 31 23 22" stroke-width="2.5" opacity=".84"/>
+      </g>
+      <use xlink:href="#cap"/>
+      <use xlink:href="#cap" y="163"/>
+    </g>
+
+    <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="66" y="56" fill="#a4eeff" font-size="26" font-weight="600">MiniCPM-o 5.5</text>
+      <text x="62" y="139" fill="#fff" font-size="78" font-weight="700" letter-spacing="-2.5">Coming Soon</text>
+      <text x="66" y="194" fill="#e3eaff" font-size="27">Model weights · Code · Deployment guides</text>
+    </g>
+  </g>
+</svg>

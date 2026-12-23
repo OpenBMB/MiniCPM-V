@@ -1,26 +1,76 @@
 <div align="center">
 
-<a href="./docs/minicpm_v4dot7_en.md"><img src="./assets/minicpmv4.7/release-hero.svg" alt="MiniCPM-V 4.7 — A new chapter in on-device multimodal AI. 35B-A3B and 1B models for images, video and documents." width="100%"></a>
+<a href="#minicpm-o-55"><img src="./assets/minicpmo5dot5/minicpm-o-5_5.png" alt="MiniCPM-o 5.5 · Native full-duplex omnimodal agent model, 35B-A3B MoE" width="100%"></a>
 
-**MiniCPM-V & MiniCPM-o · See, hear, and interact on your local devices.**
+**MiniCPM-o 5.5 · Listen, watch and speak while thinking and acting.**
 
 <p>
-  <strong><a href="./docs/minicpm_v4dot7_en.md">MiniCPM-V 4.7</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B" title="MiniCPM-V 4.7 35B-A3B on Hugging Face">🤗</a>&nbsp;35B-A3B&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" title="MiniCPM-V 4.7 1B on Hugging Face">🤗</a>&nbsp;1B&nbsp;<a href="https://huggingface.co/spaces/openbmb/MiniCPM-V-4.7-Demo" title="MiniCPM-V 4.7 Demo">🤖</a>
+  <strong><a href="#minicpm-o-55">MiniCPM-o 5.5</a></strong>&nbsp;35B-A3B
   &emsp;
-  <strong><a href="./docs/minicpm_o4dot5_en.md">MiniCPM-o 4.5</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-o-4_5" title="MiniCPM-o 4.5 on Hugging Face">🤗</a>&nbsp;<a href="https://minicpmo45.modelbest.cn" title="MiniCPM-o 4.5 Demo">🤖</a>
+  <strong><a href="./docs/minicpm_v4dot7_en.md">MiniCPM-V 4.7</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B" title="MiniCPM-V 4.7 35B-A3B on Hugging Face">🤗</a>&nbsp;35B-A3B&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" title="MiniCPM-V 4.7 1B on Hugging Face">🤗</a>&nbsp;1B&nbsp;<a href="https://huggingface.co/spaces/openbmb/MiniCPM-V-4.7-Demo" title="MiniCPM-V 4.7 Demo">🤖</a>
 </p>
 
 <p>
-  <sub><a href="#model-overview">Overview</a> &nbsp;·&nbsp; <a href="#get-started">Get started</a> &nbsp;·&nbsp; <a href="#project-resources">Resources</a> &nbsp;|&nbsp; <a href="./README_zh.md">中文</a> · English</sub>
+  <sub><a href="https://platform.modelbest.ai/playground/duplex">Official Platform</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.ai/console/docs/api/realtime-o5">API Guide</a> &nbsp;|&nbsp; <a href="./README_zh.md">中文</a> · English</sub>
 </p>
 
 </div>
 
 ## News
+- **2026-12-23** 🔥🔥🔥 We release **MiniCPM-o 5.5 API**, the world's first native full-duplex omnimodal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the **[Official Platform](https://platform.modelbest.ai/playground/duplex)** or follow the **[API Guide](https://platform.modelbest.ai/console/docs/api/realtime-o5)** to integrate it into your application.
+- 2026-10-28 We open-source the [MiniCPM-OCR suite](https://github.com/OpenBMB/MiniCPM-OCR), pairing two models for **fast, accurate parsing and result verification**: **MiniCPM-OCR 1.0** (based on **MiniCPM-V 4.6**, SOTA on Real5-OmniDocBench and OCRBench v2) and **MiniCPM-OCR Jev** for result correctness checks.
+- 2026-10-15 · We release **DSpark speculative decoding heads** in **BF16 and GGUF** for both MiniCPM-V 4.7 variants: **1B** ([**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark), [**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)) and **35B-A3B** ([**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark), [**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)).
+- 2026-10-12 · MiniCPM-V 4.7 released — the first open-source MoE model to run smoothly on-device without compromising performance, setting a new multimodal performance–efficiency Pareto frontier. [See what's new](./docs/minicpm_v4dot7_en.md).
 
-- [2026.10.28] 🔥🔥🔥 We open-source the [MiniCPM-OCR suite](https://github.com/OpenBMB/MiniCPM-OCR), pairing two models for **fast, accurate parsing and result verification**: **MiniCPM-OCR 1.0** (based on **MiniCPM-V 4.6**, SOTA on Real5-OmniDocBench and OCRBench v2) and **MiniCPM-OCR Jev** for result correctness checks.
-- **2026-10-15** · We release **DSpark speculative decoding heads** in **BF16 and GGUF** for both MiniCPM-V 4.7 variants: **1B** ([**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark), [**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)) and **35B-A3B** ([**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark), [**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)).
-- **2026-10-12 · MiniCPM-V 4.7 released** — the first open-source MoE model to run smoothly on-device without compromising performance, setting a new multimodal performance–efficiency Pareto frontier. [See what's new](./docs/minicpm_v4dot7_en.md).
+## MiniCPM-o 5.5
+
+MiniCPM-o 5.5 is the world's first **native full-duplex omnimodal agent model**. Its 35B-A3B MoE architecture supports real-time, full-duplex interaction on mobile devices. The model can call tools autonomously during continuous speech and video interaction, **listening, watching and speaking while thinking and acting**.
+
+- **🛠️ Native full-duplex function calling.** We expanded Omni-Flow into **OmniAgent-Flow**, retaining time-division multiplexing to support variable-length thinking and tool calls without interrupting conversation. 
+- **🏆 Open-source full-duplex SOTA.** MiniCPM-o 5.5 sets open-source records on **Omni-StreamingEval** and **FDB v1.5**, **outperforming Doubao-Seed-Realtime-1.0 and GPT-Live-1**. It leads sub-100B models in audio and omnimodal understanding while matching MiniCPM-V 4.7 35B-A3B in vision-language understanding and language reasoning.
+- **⚡ Real-time interaction on mobile devices.** **LES 2.0** extends lookahead expert scheduling from decoding to prefill. Our on-device optimizations cut memory use by **82%** (42.4 to 7.58 GiB) and P95 frame-level decision latency from 2.28 s to **0.88 s**.
+- **🧩 Customizable full-duplex interaction.** **[DuFlex](./docs/DuFlex_en.md)** lets developers specify what to track in camera or screen feeds, when to call tools, and whether to speak or show results silently with highlights or dynamic cards.
+
+### CPM-o Desktop
+
+**[CPM-o Desktop](https://github.com/OpenBMB/CPM-o-Desktop)** is a full-duplex omnimodal desktop agent framework specifically optimized for MiniCPM-o 5.5. It lets you use MiniCPM-o 5.5 for real-time, full-duplex voice and video conversations. You can connect **agent harnesses like Codex and Claude Code** to handle complex tasks in the background while you keep talking. The framework centrally manages task concurrency, state, and result delivery, allowing developers to continue using familiar tool-calling patterns.
+
+### Open-Source Release
+
+<p align="center">
+  <a href="./docs/minicpm_o5dot5_en.md#model-weights"><img src="./assets/minicpmo5dot5/coming-soon.svg" alt="MiniCPM-o 5.5 model weights, code, and deployment guides are coming soon." width="100%"></a>
+</p>
+
+### Evaluation
+
+We evaluate MiniCPM-o 5.5 along two dimensions: full-duplex interaction and foundational capabilities across modalities.
+
+#### Full-duplex omnimodal interaction and agent benchmarks
+
+[![MiniCPM-o 5.5 · Full-duplex benchmark radar chart](./assets/minicpmo5dot5/duplex_radar.png)](./assets/minicpmo5dot5/duplex_radar.png)
+
+[![MiniCPM-o 5.5 · Full-duplex audiovisual, speech and agent benchmark results](./assets/minicpmo5dot5/duplex_table.png)](./assets/minicpmo5dot5/duplex_table.png)
+
+In addition to existing benchmarks for omnimodal and audio duplex interaction and full-duplex voice agents, we introduce [**OmniLiveAct**](./docs/OmniLiveAct.md), a new benchmark for full-duplex omnimodal agents. It assesses whether models can accurately detect visual, auditory, and joint audiovisual events in continuous audio and video streams and invoke the right tools at the right time to fulfill user requests.
+#### Foundational capabilities across different modalities
+
+[![MiniCPM-o 5.5 · Simplex benchmark radar chart](./assets/minicpmo5dot5/simplex_radar.png)](./assets/minicpmo5dot5/simplex_radar.png)
+
+**Vision-language understanding**
+
+[![MiniCPM-o 5.5 · Simplex benchmark table 1](./assets/minicpmo5dot5/simplex_table_1.png)](./assets/minicpmo5dot5/simplex_table_1.png)
+
+**Language capabilities**
+
+[![MiniCPM-o 5.5 · Simplex benchmark table 2](./assets/minicpmo5dot5/simplex_table_2.png)](./assets/minicpmo5dot5/simplex_table_2.png)
+
+**Omnimodal understanding**
+
+[![MiniCPM-o 5.5 · Simplex benchmark table 3](./assets/minicpmo5dot5/simplex_table_3.png)](./assets/minicpmo5dot5/simplex_table_3.png)
+
+**Audio understanding and speech generation**
+
+[![MiniCPM-o 5.5 · Audio understanding and speech generation benchmark table](./assets/minicpmo5dot5/simplex_table_4.png)](./assets/minicpmo5dot5/simplex_table_4.png)
 
 ## MiniCPM-V 4.7
 
@@ -38,50 +88,15 @@ MiniCPM-V 4.7 is the latest model in the MiniCPM-V series, available in **35B-A3
   <a href="./assets/minicpmv4.7/performance_efficiency_frontier.png"><img src="./assets/minicpmv4.7/performance_efficiency_frontier.png" alt="MiniCPM-V 4.7 35B-A3B and 1B: average evaluation score versus inference time. Stars and circles denote non-reasoning mode; diamonds denote reasoning mode." width="760"></a>
 </p>
 
-**Overall Performance (35B-A3B, Instruct)**
-
-**Vision-Language**
-
-<p align="center">
-  <a href="./assets/minicpmv4.7/overall_performance_35ba3b_instruct.png"><img src="./assets/minicpmv4.7/overall_performance_35ba3b_instruct.png" alt="Vision-Language performance comparison for MiniCPM-V 4.7 35B-A3B in Instruct mode" width="90%"></a>
-</p>
-
-**Language**
-
-<p align="center">
-  <a href="./assets/minicpmv4.7/overall_performance_35ba3b_language.png"><img src="./assets/minicpmv4.7/overall_performance_35ba3b_language.png" alt="Language performance comparison for MiniCPM-V 4.7 35B-A3B in Instruct mode" width="90%"></a>
-</p>
-
-**Overall Performance (1B, Instruct)**
-
-<p align="center">
-  <a href="./assets/minicpmv4.7/overall_performance_1b_instruct.png"><img src="./assets/minicpmv4.7/overall_performance_1b_instruct.png" alt="Full performance comparison for MiniCPM-V 4.7 1B in Instruct mode" width="90%"></a>
-</p>
-
-### Smooth On-Device MoE Inference without Compromising Performance
-
-Running an MoE model on a device is only the starting point. **The real challenge is to preserve model capability while delivering smooth generation.** Storing expert weights on SSD can overcome memory capacity limits, but frequent loading stalls slow generation unless loading and computation overlap effectively. Restricting the number of experts or fixing an expert subset can speed up inference at the cost of model capability.
-
-To address this trade-off, MiniCPM-V 4.7 introduces [Lookahead Expert Scheduling](https://github.com/OpenBMB/llama.cpp-omni/blob/main/docs/les/lookahead-expert-scheduling.md), delivering a **5× speedup on real devices without sacrificing model capability**. Cross-layer routing prediction preloads experts likely to be needed by the next layer and prioritizes computation for experts selected by the actual router that are already loaded, substantially reducing loading stalls. Weight quantization and an optimized storage layout also reduce the storage footprint and make scattered reads more efficient, further accelerating loading. The recording below compares generation speed before and after inference optimization:
-
+<a name="smooth-on-device-moe-inference-without-compromising-performance"></a>
 <a name="see-it-in-action"></a>
 
 <p align="center">
-  <a href="./assets/minicpmv4.7/moe_speed_comparison_en.gif"><img src="./assets/minicpmv4.7/moe_speed_comparison_en.gif" alt="MiniCPM-V 4.7 35B-A3B on-device inference efficiency: after optimization on the left, before optimization on the right." width="640"></a>
+  <a href="./assets/minicpmv4.7/moe_speed_comparison_en.gif"><img src="./assets/minicpmv4.7/moe_speed_comparison_en.gif" alt="MiniCPM-V 4.7 35B-A3B on-device inference efficiency: after optimization on the left, before optimization on the right." width="420"></a>
 </p>
 
-### Model Weights
-
-MiniCPM-V 4.7 is available in **35B-A3B and 1B** variants. Each row lists the model weights alongside its corresponding **DSpark speculative decoding heads**, available in **BF16 and GGUF**.
-
-| Model | Description | Model&nbsp;weights | DSpark&nbsp;heads |
-|:---|:---|:---|:---|
-| MiniCPM&#8209;V&nbsp;4.7<br>**35B-A3B** | The first open-source MoE model to run smoothly on-device without compromising performance, raising the bar for on-device performance. | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-FP8)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-FP8)&nbsp;**FP8**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-int4)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-int4)&nbsp;**int4**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-AWQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-AWQ)&nbsp;**AWQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-GPTQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-GPTQ)&nbsp;**GPTQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-gguf)&nbsp;**GGUF** | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-DSpark)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)&nbsp;**GGUF** |
-| MiniCPM&#8209;V&nbsp;4.7<br>**1B** | Combines stronger capabilities with extremely high efficiency, advancing the performance–efficiency Pareto frontier for multimodal large language models. | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-int4)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-int4)&nbsp;**int4**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-AWQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-AWQ)&nbsp;**AWQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-GPTQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-GPTQ)&nbsp;**GPTQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-gguf)&nbsp;**GGUF** | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-DSpark)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-DSpark-gguf)&nbsp;**GGUF** |
-
-The 1B int4 variant uses bitsandbytes; AWQ and GPTQ use W4A16 quantization. Quantized variants reduce memory usage; GGUF weights support CPU inference.
-
-Also available on [Ollama](https://ollama.com/openbmb/minicpm-v4.7).
+<a name="model-weights"></a>
+[Model guide](./docs/minicpm_v4dot7_en.md) · [Weights & DSpark heads](./docs/minicpm_v4dot7_en.md#model-weights) · [Evaluation](./docs/minicpm_v4dot7_en.md#evaluation) · [On-device inference](./docs/minicpm_v4dot7_en.md#on-device-capability-and-efficiency) · [Examples](./docs/minicpm_v4dot7_en.md#examples) · [Usage](./docs/minicpm_v4dot7_en.md#usages)
 
 ## MiniCPM-o 4.5
 
@@ -155,13 +170,13 @@ MiniCPM-o 4.5 is the latest model in the MiniCPM-o series, a **9B end-to-end omn
 <table>
   <thead>
     <tr>
-      <th align="left"><b>MiniCPM-V 4.7</b></th>
-      <th align="left"><b>MiniCPM-o 4.5</b></th>
+      <th align="center"><b>MiniCPM-V 4.7</b></th>
+      <th align="center"><b>MiniCPM-o 4.5</b></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="#model-weights">Model weights</a></td>
+      <td align="center"><a href="./docs/minicpm_v4dot7_en.md#model-weights">Model weights</a></td>
       <td align="center"><a href="./docs/minicpm_o4dot5_en.md#model-weights">Model weights</a></td>
     </tr>
     <tr>

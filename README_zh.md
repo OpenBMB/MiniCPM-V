@@ -1,26 +1,78 @@
 <div align="center">
 
-<a href="./docs/minicpm_v4dot7_zh.md"><img src="./assets/minicpmv4.7/release-hero.svg" alt="MiniCPM-V 4.7：端侧多模态 AI 的新一代。35B-A3B 与 1B，理解图像、视频和文档。" width="100%"></a>
+<a href="#minicpm-o-55"><img src="./assets/minicpmo5dot5/minicpm-o-5_5_zh.png" alt="MiniCPM-o 5.5 · 原生全双工全模态智能体模型，35B-A3B MoE" width="100%"></a>
 
-**MiniCPM-V & MiniCPM-o · 把看、听、交互，带到你的端侧设备上。**
+**MiniCPM-o 5.5 · 边听边看边说，边思考边行动。**
 
 <p>
-  <strong><a href="./docs/minicpm_v4dot7_zh.md">MiniCPM-V 4.7</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B" title="MiniCPM-V 4.7 35B-A3B on Hugging Face">🤗</a>&nbsp;35B-A3B&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" title="MiniCPM-V 4.7 1B on Hugging Face">🤗</a>&nbsp;1B&nbsp;<a href="https://huggingface.co/spaces/openbmb/MiniCPM-V-4.7-Demo" title="MiniCPM-V 4.7 Demo">🤖</a>
+  <strong><a href="#minicpm-o-55">MiniCPM-o 5.5</a></strong>&nbsp;35B-A3B
   &emsp;
-  <strong><a href="./docs/minicpm_o4dot5_zh.md">MiniCPM-o 4.5</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-o-4_5" title="MiniCPM-o 4.5 on Hugging Face">🤗</a>&nbsp;<a href="https://minicpmo45.modelbest.cn" title="MiniCPM-o 4.5 Demo">🤖</a>
+  <strong><a href="./docs/minicpm_v4dot7_zh.md">MiniCPM-V 4.7</a></strong>&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B" title="MiniCPM-V 4.7 35B-A3B on Hugging Face">🤗</a>&nbsp;35B-A3B&nbsp;<a href="https://huggingface.co/openbmb/MiniCPM-V-4.7-1B" title="MiniCPM-V 4.7 1B on Hugging Face">🤗</a>&nbsp;1B&nbsp;<a href="https://huggingface.co/spaces/openbmb/MiniCPM-V-4.7-Demo" title="MiniCPM-V 4.7 Demo">🤖</a>
 </p>
 
 <p>
-  <sub><a href="#模型概览">模型概览</a> &nbsp;·&nbsp; <a href="#开始使用">开始使用</a> &nbsp;·&nbsp; <a href="#项目资源">项目资源</a> &nbsp;|&nbsp; 中文 · <a href="./README.md">English</a></sub>
+  <sub><a href="https://platform.modelbest.cn/playground/duplex">官方体验平台</a> &nbsp;·&nbsp; <a href="https://platform.modelbest.cn/console/docs/api/realtime-o5">API 指南</a> &nbsp;|&nbsp; 中文 · <a href="./README.md">English</a></sub>
 </p>
 
 </div>
 
 ## 最新动态
 
-- [2026.10.28] 🔥🔥🔥 我们开源了 [MiniCPM-OCR 套件](https://github.com/OpenBMB/MiniCPM-OCR)，包含两个模型，兼顾**快速准确解析与质量把关**：**MiniCPM-OCR 1.0**（基于 **MiniCPM-V 4.6**，Real5-OmniDocBench 与 OCRBench v2 SOTA）和用于结果正确性检查的 **MiniCPM-OCR Jev**。
+- **2026-12-23** 🔥🔥🔥 我们正式发布 **MiniCPM-o 5.5 API**。MiniCPM-o 5.5 是全球首个原生全双工全模态智能体模型，能够边听边看边说，边思考边行动。欢迎前往[**官方体验平台**](https://platform.modelbest.cn/playground/duplex)试用，或参考 [**API 指南**](https://platform.modelbest.cn/console/docs/api/realtime-o5) 将模型接入你的应用。
+- 2026-10-28 · 我们开源了 [MiniCPM-OCR 套件](https://github.com/OpenBMB/MiniCPM-OCR)，包含两个模型，兼顾**快速准确解析与质量把关**：**MiniCPM-OCR 1.0**（基于 **MiniCPM-V 4.6**，Real5-OmniDocBench 与 OCRBench v2 SOTA）和用于结果正确性检查的 **MiniCPM-OCR Jev**。
 - **2026-10-15** · 我们发布了 MiniCPM-V 4.7 的 **DSpark 投机采样头**，两个尺寸均提供 **BF16 和 GGUF 版本**：**1B**（[**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark)、[**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)）和 **35B-A3B**（[**DSpark-BF16**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark)、[**DSpark-GGUF**](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)）。
 - **2026-10-12 · MiniCPM-V 4.7 发布** — 首个端侧无损流畅运行的开源 MoE 模型，刷新多模态性能—效率帕累托前沿。[查看这一代的新变化](./docs/minicpm_v4dot7_zh.md)。
+
+## MiniCPM-o 5.5
+
+MiniCPM-o 5.5 是全球首个**原生全双工全模态智能体模型**，采用 35B-A3B MoE 架构，支持移动端本地流畅的全双工全模态交互。模型能够在连续的语音和视频交互中自主调用工具，做到**边听边看边说，边思考边行动**。
+
+- **🛠️ 全双工原生工具调用。** 我们将 Omni-Flow 扩展为 **OmniAgent-Flow**，保留时分复用机制，支持变长的思考与工具调用，无需中断对话。
+- **🏆 开源领先的全双工全模态能力。** 在全双工视听评测 **Omni-StreamingEval** 与全双工语音评测 **FDB v1.5** 上刷新开源 SOTA，**领先 Doubao-Seed-Realtime-1.0 和 GPT-Live-1**。模型在扩展音频与全模态能力的同时，图文理解与语言推理相比 MiniCPM-V 4.7 35B-A3B 不退化，全模态与音频理解达到 100B 以下最强水平。
+- **⚡ 移动端本地实时交互。** **LES 2.0** 将 MoE 专家预读从解码阶段扩展至预填充阶段。经过端侧优化，内存占用从 42.4 GiB 降至 7.58 GiB，减少 **82%**，整帧判定的 P95 延迟从 2.28 秒降至 **0.88 秒**。
+- **🧩 高度可定制的全双工交互。** 通过 **[DuFlex](./docs/DuFlex.md)**，开发者可以指定模型关注摄像头或屏幕画面中的哪些变化、何时调用工具，还可以选择语音播报，或仅通过高亮标注和动态卡片展示结果。
+
+### CPM-o Desktop
+
+**[CPM-o Desktop](https://github.com/OpenBMB/CPM-o-Desktop)** 是专为 MiniCPM-o 5.5 优化的全双工全模态桌面智能体框架。你可以在桌面端与 MiniCPM-o 5.5 进行实时语音和视频对话。接入 **Codex、Claude Code 等 Agent Harness** 后，你可以一边与模型交谈，一边让它们在后台处理复杂任务。框架统一管理任务并发、状态和结果回传，让开发者可以沿用熟悉的工具调用方式。
+
+### 开源进展
+
+<p align="center">
+  <a href="./docs/minicpm_o5dot5_zh.md#模型权重"><img src="./assets/minicpmo5dot5/coming-soon.svg" alt="MiniCPM-o 5.5 模型权重、推理代码和部署指南即将发布。" width="100%"></a>
+</p>
+
+### 性能评估
+
+我们从全双工交互能力和各模态基础能力两个维度对 MiniCPM-o 5.5 进行系统评估。
+
+#### 全双工全模态交互与智能体评测
+
+[![MiniCPM-o 5.5 · 全双工评测雷达图](./assets/minicpmo5dot5/duplex_radar_zh.png)](./assets/minicpmo5dot5/duplex_radar_zh.png)
+
+[![MiniCPM-o 5.5 · 全双工视听、语音与智能体评测对比](./assets/minicpmo5dot5/duplex_table_zh.png)](./assets/minicpmo5dot5/duplex_table_zh.png)
+
+在现有的全模态双工、音频双工及全双工语音智能体评测的基础上，我们进一步引入了 [**OmniLiveAct**](./docs/OmniLiveAct_zh.md)，将评测范围拓展至全双工全模态智能体场景。该基准系统评估模型能否在持续接收音视频输入的过程中，准确识别**视觉事件、音频事件和音画联合事件**，并在恰当时机调用相应工具，以完成用户指定的任务。
+
+#### 基础能力评测
+
+[![MiniCPM-o 5.5 · 单工评测雷达图](./assets/minicpmo5dot5/simplex_radar.png)](./assets/minicpmo5dot5/simplex_radar.png)
+
+**图文理解**
+
+[![MiniCPM-o 5.5 · 单工评测表 1](./assets/minicpmo5dot5/simplex_table_1.png)](./assets/minicpmo5dot5/simplex_table_1.png)
+
+**文本能力**
+
+[![MiniCPM-o 5.5 · 单工评测表 2](./assets/minicpmo5dot5/simplex_table_2.png)](./assets/minicpmo5dot5/simplex_table_2.png)
+
+**全模态理解**
+
+[![MiniCPM-o 5.5 · 单工评测表 3](./assets/minicpmo5dot5/simplex_table_3.png)](./assets/minicpmo5dot5/simplex_table_3.png)
+
+**音频理解与语音生成**
+
+[![MiniCPM-o 5.5 · 音频理解与语音生成评测表](./assets/minicpmo5dot5/simplex_table_4.png)](./assets/minicpmo5dot5/simplex_table_4.png)
 
 ## MiniCPM-V 4.7
 
@@ -36,49 +88,14 @@ MiniCPM-V 4.7 是 MiniCPM-V 系列的最新模型，提供 **35B-A3B 和 1B 两�
   <a href="./assets/minicpmv4.7/performance_efficiency_frontier_zh.png"><img src="./assets/minicpmv4.7/performance_efficiency_frontier_zh.png" alt="MiniCPM-V 4.7 35B-A3B 和 1B 的平均评测得分与推理时间对比；星形和圆形为非思考模式，菱形为思考模式。" width="760"></a>
 </p>
 
-**完整性能对比（35B-A3B，Instruct）**
-
-**Vision-Language**
+<a name="无损且流畅的-moe-端侧推理"></a>
 
 <p align="center">
-  <a href="./assets/minicpmv4.7/overall_performance_35ba3b_instruct_zh.png"><img src="./assets/minicpmv4.7/overall_performance_35ba3b_instruct_zh.png" alt="MiniCPM-V 4.7 35B-A3B 在 Instruct 模式下的 Vision-Language 性能对比" width="90%"></a>
+  <a href="./assets/minicpmv4.7/moe_speed_comparison_zh.gif"><img src="./assets/minicpmv4.7/moe_speed_comparison_zh.gif" alt="MiniCPM-V 4.7 35B-A3B 端侧推理效率对比：左侧为优化后，右侧为优化前。" width="420"></a>
 </p>
 
-**Language**
-
-<p align="center">
-  <a href="./assets/minicpmv4.7/overall_performance_35ba3b_language_zh.png"><img src="./assets/minicpmv4.7/overall_performance_35ba3b_language_zh.png" alt="MiniCPM-V 4.7 35B-A3B 在 Instruct 模式下的 Language 性能对比" width="90%"></a>
-</p>
-
-**完整性能对比（1B，Instruct）**
-
-<p align="center">
-  <a href="./assets/minicpmv4.7/overall_performance_1b_instruct_zh.png"><img src="./assets/minicpmv4.7/overall_performance_1b_instruct_zh.png" alt="MiniCPM-V 4.7 1B 在 Instruct 模式下的完整性能对比" width="90%"></a>
-</p>
-
-
-### 无损且流畅的 MoE 端侧推理
-
-让 MoE 在端侧运行只是起点，**真正的挑战是同时保留模型能力与流畅的生成速度**。将专家权重存放在 SSD 中可以突破内存容量限制，但若加载与计算无法有效并行，频繁的加载等待就会拖慢生成；限制专家数量、固定专家集合等方式虽能提速，却可能以模型能力退化为代价。
-
-为了解决这一两难问题，MiniCPM-V 4.7 提出[前瞻专家调度技术](https://github.com/OpenBMB/llama.cpp-omni/blob/main/docs/les/lookahead-expert-scheduling.zh.md)，**在不牺牲模型能力条件下实现 x5 的端侧真实加速**。通过跨层路由预测，提前加载下一层可能用到的专家并优先计算已加载的专家，显著减少了加载等待时间；同时，结合权重量化与存储布局优化策略，减少权重存储重和读取分散的问题，显著提升加载速度。推理优化前后的生成速度对比：
-
-<p align="center">
-  <a href="./assets/minicpmv4.7/moe_speed_comparison_zh.gif"><img src="./assets/minicpmv4.7/moe_speed_comparison_zh.gif" alt="MiniCPM-V 4.7 35B-A3B 端侧推理效率对比：左侧为优化后，右侧为优化前。" width="640"></a>
-</p>
-
-### 模型权重
-
-MiniCPM-V 4.7 提供 **35B-A3B 和 1B** 两种规格。每行列出主模型权重及其对应的 **DSpark 投机采样头**，DSpark 均提供 **BF16 和 GGUF** 版本。
-
-| 模型 | 简介 | 主&#8288;模&#8288;型&#8288;权&#8288;重&#8288;下&#8288;载 | DSpark&nbsp;采&#8288;样&#8288;头 |
-|:---|:---|:---|:---|
-| MiniCPM&#8209;V&nbsp;4.7<br>**35B-A3B** | 首个可在端侧无损流畅运行的开源 MoE 模型，突破端侧性能上限。 | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-FP8)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-FP8)&nbsp;**FP8**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-int4)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-int4)&nbsp;**int4**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-AWQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-AWQ)&nbsp;**AWQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-GPTQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-GPTQ)&nbsp;**GPTQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-gguf)&nbsp;**GGUF** | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-DSpark)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-35B-A3B-DSpark-gguf)&nbsp;**GGUF** |
-| MiniCPM&#8209;V&nbsp;4.7<br>**1B** | 兼顾能力提升与超高效率，多模态大模型效率-效果帕累托新前沿。 | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-int4)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-int4)&nbsp;**int4**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-AWQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-AWQ)&nbsp;**AWQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-GPTQ)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-GPTQ)&nbsp;**GPTQ**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-gguf)&nbsp;**GGUF** | [🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-DSpark)&nbsp;**BF16**<br>[🤗](https://huggingface.co/openbmb/MiniCPM-V-4.7-1B-DSpark-gguf)&nbsp;&nbsp;[<img src="./assets/modelscope_logo.png" width="20px"></img>](https://modelscope.cn/models/OpenBMB/MiniCPM-V-4.7-1B-DSpark-gguf)&nbsp;**GGUF** |
-
-1B int4 版本采用 bitsandbytes 量化；AWQ 和 GPTQ 均采用 W4A16 量化。量化版本可降低内存或显存占用；GGUF 权重支持 CPU 推理。
-
-也可通过 [Ollama](https://ollama.com/openbmb/minicpm-v4.7) 下载。
+<a name="模型权重"></a>
+[模型指南](./docs/minicpm_v4dot7_zh.md) · [模型权重与 DSpark 采样头](./docs/minicpm_v4dot7_zh.md#模型权重) · [性能评估](./docs/minicpm_v4dot7_zh.md#性能评估) · [端侧推理](./docs/minicpm_v4dot7_zh.md#端侧能力与效率) · [典型示例](./docs/minicpm_v4dot7_zh.md#典型示例) · [使用说明](./docs/minicpm_v4dot7_zh.md#使用说明)
 
 ## MiniCPM-o 4.5
 
@@ -152,13 +169,13 @@ MiniCPM-o 4.5 是 MiniCPM-o 系列的最新模型，是一个 **9B 端到端全�
 <table>
   <thead>
     <tr>
-      <th align="left"><b>MiniCPM-V 4.7</b></th>
-      <th align="left"><b>MiniCPM-o 4.5</b></th>
+      <th align="center"><b>MiniCPM-V 4.7</b></th>
+      <th align="center"><b>MiniCPM-o 4.5</b></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="#模型权重">模型权重</a></td>
+      <td align="center"><a href="./docs/minicpm_v4dot7_zh.md#模型权重">模型权重</a></td>
       <td align="center"><a href="./docs/minicpm_o4dot5_zh.md#模型权重">模型权重</a></td>
     </tr>
     <tr>
