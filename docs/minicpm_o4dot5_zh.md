@@ -1139,12 +1139,12 @@
 
 - 不使用 TTS 或流式推理：
 ```bash
-pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils>=1.0.5"
+pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils>=1.0.6"
 ```
 
 - 使用 TTS 或流式推理：
 ```bash
-pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils[all]>=1.0.5"
+pip install "transformers==4.51.0" accelerate "torch>=2.3.0,<=2.8.0" "torchaudio<=2.8.0" "minicpmo-utils[all]>=1.0.6"
 ```
 
 
@@ -1960,7 +1960,7 @@ msgs = [
         "content": [
             {"type": "image_url", "image_url": {"url": "/path/to/image.jpg"}},
             {"type": "audio_url", "audio_url": {"url": "/path/to/audio.wav"}},
-            {"type": "video_url", "video_url": {"url": "/path/to/video.mp4", "use_audio": True}},
+            {"type": "video_url", "video_url": {"url": "/path/to/video.mp4", "use_audio": False}},
             {"type": "text", "text": "Describe this."}
         ]
     }
@@ -1975,6 +1975,8 @@ msgs = [
 | `image_url` | `{"type": "image_url", "image_url": {"url": "..."}}` | `PIL.Image` |
 | `audio_url` | `{"type": "audio_url", "audio_url": {"url": "..."}}` | `np.ndarray`（16kHz 单声道） |
 | `video_url` | `{"type": "video_url", "video_url": {"url": "...", "stack_frames": 1, "use_audio": True}}` | `List[Image, ndarray, ...]` |
+
+只需视频帧时，将 `video_url` 中的 `use_audio` 设为 `False`。此设置支持无音轨视频，也会跳过有声视频的音轨。请使用 `minicpmo-utils>=1.0.6`。如果模型保存在本地，请更新模型目录中的 [`utils.py`](https://huggingface.co/openbmb/MiniCPM-o-4_5/blob/main/utils.py)，以便将此选项传给视频读取函数。
 
 - **URL 来源**：支持本地文件路径或 `http://`/`https://` URL
 - **混合格式**：原生对象和结构化字典可在同一 content 列表中混用
