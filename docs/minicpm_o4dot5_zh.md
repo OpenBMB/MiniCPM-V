@@ -2026,7 +2026,7 @@ msgs = [
 
 #### 在其他训练、推理框架中使用 MiniCPM-o 4.5
 
-MiniCPM-o 4.5 支持 vLLM, SGLang, llama.cpp, Ollama 等[推理框架](./deployment_zh.md#训练和推理框架与-api-支持)，和 LLaMA-Factory, SWIFT 等[训练框架](./deployment_zh.md#训练和推理框架与-api-支持)。
+MiniCPM-o 4.5 支持 vLLM, SGLang, llama.cpp, Ollama 等[推理框架](./deployment_zh.md#训练和推理框架与-api-支持)，和 LLaMA-Factory、SWIFT 以及 [VeRL-Omni](https://github.com/verl-project/verl-omni)（GSPO / DPO / OPD 强化学习后训练）等[训练框架](./deployment_zh.md#训练和推理框架与-api-支持)。
 
 
 ### 模型局限性

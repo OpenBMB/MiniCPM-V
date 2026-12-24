@@ -194,14 +194,15 @@ FlagRelease是FlagOS团队构建的一套面向多架构人工智能芯片的大
 
 
 
-### 训练：LLaMA-Factory、SWIFT
+### 训练：LLaMA-Factory、SWIFT、VeRL-Omni
 
-MiniCPM-V 和 MiniCPM-o 模型支持通过 LLaMA-Factory 和 SWIFT 等框架训练。具体用法可以参考我们的[使用指南](https://github.com/OpenSQZ/MiniCPM-V-Cookbook)。
+MiniCPM-V 和 MiniCPM-o 模型支持通过 LLaMA-Factory、SWIFT 进行微调，以及通过 [VeRL-Omni](https://github.com/verl-project/verl-omni) 进行强化学习后训练。具体用法可以参考我们的[使用指南](https://github.com/OpenSQZ/MiniCPM-V-Cookbook)。
 
 | 框架 | MiniCPM-V 4.7 | 更多 MiniCPM-V/o 模型 |
 |:---|:---:|:---:|
 | LLaMA-Factory | [微调指南](https://github.com/OpenSQZ/MiniCPM-V-CookBook/tree/main/finetune/llamafactory) | [微调指南](https://github.com/OpenSQZ/MiniCPM-V-CookBook/tree/main/finetune/llamafactory) |
 | SWIFT | [微调指南](https://github.com/OpenSQZ/MiniCPM-V-CookBook/blob/main/finetune/swift/swift_minicpmv47_35b_zh.md) | [微调指南](https://github.com/OpenSQZ/MiniCPM-V-CookBook/tree/main/finetune/swift) |
+| [VeRL-Omni](https://github.com/verl-project/verl-omni) | - | MiniCPM-o 4.5 RL：[GSPO](https://github.com/verl-project/verl-omni/tree/main/examples/gspo_trainer/minicpm) · [DPO](https://github.com/verl-project/verl-omni/tree/main/examples/dpo_trainer/minicpm) · [OPD](https://github.com/verl-project/verl-omni/tree/main/examples/opd_trainer/minicpm_o) |
 
 
 ### API
